@@ -1,0 +1,10 @@
+# Les données fournies pour le TP restent en local.
+data/*
+!data/.gitkeep
+
+# Fichiers générés par Spark et Jupyter.
+events/*
+!events/.gitkeep
+resultats/*
+!resultats/.gitkeep
+notebooks/.ipynb_checkpoints/
